@@ -1,0 +1,30 @@
+body{
+  background-color: black;
+}
+button{
+  padding:15px;
+  font-size: 15px;
+  background-color: blue;
+  margin: 100px 600px;
+  border-left-color: rgb(233, 122, 12);
+  height: 50px;
+  width: 100px;
+  color: white;
+  transition:all 1s ease;
+}
+button:hover{
+  border-radius: 10px;
+  background-color: green;
+  border: none;
+  animation: a 1s ease 1;
+}
+
+@keyframes a {
+  0%{
+    transform: scale(1);
+  }
+  100%{
+    transform: scale(1.5);
+  }
+  
+}
